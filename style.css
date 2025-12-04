@@ -1,0 +1,24 @@
+p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.card-custom {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-custom:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px #ff4d6d;
+}
+
+.card-img-rounded {
+  border-radius: 10px;
+}
+
+.form-custom:focus {
+  box-shadow: 0 0 5px #ff4d6d;
+}
+
+.footer-small {
+  font-size: 14px;
+}
